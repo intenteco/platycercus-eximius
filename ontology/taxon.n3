@@ -1,0 +1,30 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix twin: <https://ecopunk.org/ontology/twin#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/platycercus-eximius> a eco:PsittacineSpecimen ;
+    dct:title "Platycercus eximius (Eastern Rosella)" ;
+    dwc:scientificName "Platycercus eximius" ;
+    dwc:vernacularName "Eastern rosella" ;
+    dwc:order "Psittaciformes" ;
+    dwc:family "Psittacidae" ;
+    eco:bodyPlan "psittacine" ;
+    eco:bodyLengthM "0.3"^^xsd:decimal ;
+    eco:wingspanM "0.44"^^xsd:decimal ;
+    eco:adultMassKg "0.105"^^xsd:decimal ;
+    eco:groundContact "zygodactyl_toe_y_0" ;
+    eco:nonViolent true ;
+    eco:crestStyle "cap" ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/platycercus-eximius#socket_perch> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/platycercus-eximius#socket_beak> ;
+    twin:hasFamilyManifest <https://ecopunk.org/entity/taxa/platycercus-eximius#twin-family> .
+
+<https://ecopunk.org/entity/taxa/platycercus-eximius#twin-family> a twin:TwinFamilyManifest ;
+    twin:primaryPhenotype "male" ;
+    twin:dimorphic true ;
+    twin:sexMorph <https://ecopunk.org/entity/taxa/platycercus-eximius#sex-male> , <https://ecopunk.org/entity/taxa/platycercus-eximius#sex-female> .
+
+<https://ecopunk.org/entity/taxa/platycercus-eximius#sex-male> a twin:SexMorph ; twin:sex "male" ; twin:note "Red head, white cheeks, yellow belly, green scalloped back, and blue wings." .
+<https://ecopunk.org/entity/taxa/platycercus-eximius#sex-female> a twin:SexMorph ; twin:sex "female" ; twin:note "Same pattern, with a slightly greener crown and a smaller wing patch." .
