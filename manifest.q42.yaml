@@ -35,3 +35,13 @@ twin_family_manifest:
       note: "Red head, white cheeks, yellow belly, green scalloped back, and blue wings."
     - id: "female"
       note: "Same pattern, with a slightly greener crown and a smaller wing patch."
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:9c3a48cf939e0fedb80ef7fdbb9bbc91008503b2bae07a36d6c97e2fe788f322"
+  pre_upgrade_sha256: "9c3a48cf939e0fedb80ef7fdbb9bbc91008503b2bae07a36d6c97e2fe788f322"
