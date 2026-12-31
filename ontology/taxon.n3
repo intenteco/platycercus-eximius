@@ -1,10 +1,10 @@
-@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix eco: <https://ns.civics.au/ecopunk/ontology/biosphere#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
-@prefix twin: <https://ecopunk.org/ontology/twin#> .
+@prefix twin: <https://ns.civics.au/ecopunk/ontology/twin#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://ecopunk.org/entity/taxa/platycercus-eximius> a eco:PsittacineSpecimen ;
+<https://ns.civics.au/ecopunk/entity/taxa/platycercus-eximius> a eco:PsittacineSpecimen ;
     dct:title "Platycercus eximius (Eastern Rosella)" ;
     dwc:scientificName "Platycercus eximius" ;
     dwc:vernacularName "Eastern rosella" ;
@@ -17,14 +17,14 @@
     eco:groundContact "zygodactyl_toe_y_0" ;
     eco:nonViolent true ;
     eco:crestStyle "cap" ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/platycercus-eximius#socket_perch> ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/platycercus-eximius#socket_beak> ;
-    twin:hasFamilyManifest <https://ecopunk.org/entity/taxa/platycercus-eximius#twin-family> .
+    eco:hasSocket <https://ns.civics.au/ecopunk/entity/taxa/platycercus-eximius#socket_perch> ;
+    eco:hasSocket <https://ns.civics.au/ecopunk/entity/taxa/platycercus-eximius#socket_beak> ;
+    twin:hasFamilyManifest <https://ns.civics.au/ecopunk/entity/taxa/platycercus-eximius#twin-family> .
 
-<https://ecopunk.org/entity/taxa/platycercus-eximius#twin-family> a twin:TwinFamilyManifest ;
+<https://ns.civics.au/ecopunk/entity/taxa/platycercus-eximius#twin-family> a twin:TwinFamilyManifest ;
     twin:primaryPhenotype "male" ;
     twin:dimorphic true ;
-    twin:sexMorph <https://ecopunk.org/entity/taxa/platycercus-eximius#sex-male> , <https://ecopunk.org/entity/taxa/platycercus-eximius#sex-female> .
+    twin:sexMorph <https://ns.civics.au/ecopunk/entity/taxa/platycercus-eximius#sex-male> , <https://ns.civics.au/ecopunk/entity/taxa/platycercus-eximius#sex-female> .
 
-<https://ecopunk.org/entity/taxa/platycercus-eximius#sex-male> a twin:SexMorph ; twin:sex "male" ; twin:note "Red head, white cheeks, yellow belly, green scalloped back, and blue wings." .
-<https://ecopunk.org/entity/taxa/platycercus-eximius#sex-female> a twin:SexMorph ; twin:sex "female" ; twin:note "Same pattern, with a slightly greener crown and a smaller wing patch." .
+<https://ns.civics.au/ecopunk/entity/taxa/platycercus-eximius#sex-male> a twin:SexMorph ; twin:sex "male" ; twin:note "Red head, white cheeks, yellow belly, green scalloped back, and blue wings." .
+<https://ns.civics.au/ecopunk/entity/taxa/platycercus-eximius#sex-female> a twin:SexMorph ; twin:sex "female" ; twin:note "Same pattern, with a slightly greener crown and a smaller wing patch." .

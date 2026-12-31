@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 231744,
-    "path": "\\\\?\\C:\\github\\eco-intent\\platycercus-eximius\\dist\\platycercus-eximius.10d",
+    "path": "\\/?/<workspace>/eco-intent/platycercus-eximius/dist/platycercus-eximius.10d",
     "sha256": "0a75482b85562d51a8f82bbd4179da3ef3406f84e4fa3ac100dc836a87c37909"
   },
   "textures": {
