@@ -19,7 +19,7 @@
       0.08677999675273895,
       -0.013860002160072327
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 27,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 15024,
     "vertex_count": 7594,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 231744,
-    "path": "\\/?/<workspace>/eco-intent/platycercus-eximius/dist/platycercus-eximius.10d",
-    "sha256": "0a75482b85562d51a8f82bbd4179da3ef3406f84e4fa3ac100dc836a87c37909"
+    "bytes": 2175360,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\platycercus-eximius\\cubic_exhibit\\export\\platycercus-eximius-pbr.10d",
+    "sha256": "54f8d012c9d18c916fc4715be4e6f06c838f860cb8104e6e21b4680c43e17dc1"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 129578,
+      "bytes": 4775524,
       "camera_distance_applied": 0.4911094903945923,
       "camera_distance_requested": 0.4911094903945923,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "51b98c5ccbe4a6268d9929bbd33fbdedc80f78caf8c60a68a39cbf610e541080",
+      "sha256": "5f4e3eab8696e17c7081ba6f0fd64bbeb23cd3a7c92b4ffe5ce917499f3427f1",
       "width": 2048
     },
     {
-      "bytes": 140947,
+      "bytes": 4756299,
       "camera_distance_applied": 0.4911094903945923,
       "camera_distance_requested": 0.4911094903945923,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "3aabcdda6e1f21e3c945b724ff95e8e5a2e9efe25066920302815c1fbcb8d947",
+      "sha256": "98d059bbea33bc133d14af9388150b88a7c0156c9faacc9e76049d5933ae8ac5",
       "width": 2048
     },
     {
-      "bytes": 126134,
+      "bytes": 4738228,
       "camera_distance_applied": 0.4911094903945923,
       "camera_distance_requested": 0.4911094903945923,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "72f20efc085e34661e7af97744a029d36af714160165cb7970ba519f79d26ad7",
+      "sha256": "20830c4f3e2792bfee8247a66c0619369c4fee4f90380680de127ced5f97003c",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-19",
-  "slug": "platycercus-eximius",
-  "inspected_by_generator": false
+  ]
 }
