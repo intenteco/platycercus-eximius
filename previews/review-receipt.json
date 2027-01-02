@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1555264,
-    "path": "\\\\?\\C:\\github\\eco-intent\\platycercus-eximius\\dist\\platycercus-eximius-pbr.10d",
+    "path": "platycercus-eximius/dist/platycercus-eximius-pbr.10d",
     "sha256": "65cd50230688a30c086a6c4f04c3b104c95c726ad2388f3a814d07114c0eb60b"
   },
   "textures": {
     "asset_key": "outputs/platycercus-eximius-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\platycercus-eximius\\dist\\platycercus-eximius.hmc",
+    "hmc_path": "platycercus-eximius/dist/platycercus-eximius.hmc",
     "hmc_sha256": "983c831f64e9259987437333bd374e05e3c8f1e223a002bf1274daaefc07dea2",
     "requested": 2,
     "resident": 2
